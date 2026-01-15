@@ -24,7 +24,7 @@ class TestCalculator:
         result = cal.subtract(a, b)
 
         # assert
-        expected = 5555
+        expected = 3087
         assert result == expected
 
     def test_mult(self):
@@ -37,7 +37,7 @@ class TestCalculator:
         result = cal.multiply(a, b)
 
         # assert
-        expected = 5555
+        expected = 5332114
         assert result == expected
 
     def test_div(self):
@@ -50,5 +50,5 @@ class TestCalculator:
         result = cal.divide(a, b)
 
         # assert
-        expected = 5555
+        expected = 4
         assert result == expected
